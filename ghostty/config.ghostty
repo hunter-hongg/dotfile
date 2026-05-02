@@ -1,0 +1,97 @@
+# =============================================================================
+# Ghostty 配置 — 优化 & 美化版
+# 适用环境: Fedora 44 / KDE Plasma / Fish / FiraCode Nerd Font
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 🎨 外观主题
+# -----------------------------------------------------------------------------
+theme = Gruvbox Dark
+
+# -----------------------------------------------------------------------------
+# 🔤 字体设置
+# -----------------------------------------------------------------------------
+font-family = FiraCode Nerd Font
+font-size = 13
+
+# 开启 FiraCode 连字特性
+font-feature = calt
+font-feature = liga
+font-feature = ss02
+font-feature = ss03
+font-feature = ss05
+font-feature = ss06
+font-feature = ss07
+font-feature = ss08
+
+# -----------------------------------------------------------------------------
+# 🪟 窗口设置
+# -----------------------------------------------------------------------------
+# 内边距 — 让内容呼吸
+window-padding-x = 14
+window-padding-y = 10
+
+# 窗口背景透明度（需要 KDE 合成器支持）
+background-opacity = 0.93
+background-blur-radius = 30
+
+# 窗口装饰 — KDE 下使用 Breeze 原生装饰
+window-decoration = auto
+
+# 保存/恢复窗口状态
+window-save-state = always
+
+# 新窗口宽度和高度（列 x 行）
+window-width = 100
+window-height = 30
+
+# 关闭行为
+confirm-close-surface = false
+
+# -----------------------------------------------------------------------------
+# 🖱️ 光标设置
+# -----------------------------------------------------------------------------
+cursor-style = bar
+cursor-style-blink = true
+
+# -----------------------------------------------------------------------------
+# 🧠 终端行为
+# -----------------------------------------------------------------------------
+# 打字时自动隐藏鼠标
+mouse-hide-while-typing = true
+
+# 选中即复制到剪贴板
+copy-on-select = clipboard
+
+# Shell 集成 — Fish 原生支持
+shell-integration = fish
+
+# -----------------------------------------------------------------------------
+# ⌨️ 快捷键
+# -----------------------------------------------------------------------------
+# 调整字号
+keybind = super+plus=increase_font_size:1
+keybind = super+minus=decrease_font_size:1
+keybind = super+0=reset_font_size
+
+# 分屏（类似 tmux 风格）
+keybind = super+|=new_split:right
+keybind = super+%=new_split:down
+
+# 切换分屏焦点
+keybind = super+left=goto_split:left
+keybind = super+right=goto_split:right
+keybind = super+up=goto_split:top
+keybind = super+down=goto_split:bottom
+
+# 关闭分屏 / 标签页
+keybind = super+w=close_surface
+
+# 新建窗口 / 标签页
+keybind = super+shift+enter=new_window
+
+# 全屏
+keybind = super+enter=toggle_fullscreen
+
+# 搜索 / 快速终端
+keybind = super+shift+f=toggle_quick_terminal
